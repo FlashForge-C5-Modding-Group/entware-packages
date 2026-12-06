@@ -1,0 +1,261 @@
+[
+ {
+  "package": "ar",
+  "file": "ar_2.46.0-1_mipsel-3.4.ipk",
+  "sha256": "71f715a075767a3660cc2f69c329a48e986b973536bf1f036d1b7372d78eaa99",
+  "size": 27780,
+  "status": "ok"
+ },
+ {
+  "package": "binutils",
+  "file": "binutils_2.46.0-1_mipsel-3.4.ipk",
+  "sha256": "624a31f49de0d85c50d7bccf575e2292d8aac3dca04ab88d6a42d225cb3a6d5b",
+  "size": 1167009,
+  "status": "ok"
+ },
+ {
+  "package": "bzip2",
+  "file": "bzip2_1.0.8-2_mipsel-3.4.ipk",
+  "sha256": "9a29f1a56b2cff61d24fa521ba31c6ce6783129ed813184c158fcc14997a923e",
+  "size": 14998,
+  "status": "ok"
+ },
+ {
+  "package": "ca-bundle",
+  "file": "ca-bundle_20260816-2_all.ipk",
+  "sha256": "2b59fb803ede1b9bf4638d5522f469cb6e5a82da564331cf818bd69b7544372a",
+  "size": 107102,
+  "status": "ok"
+ },
+ {
+  "package": "curl",
+  "file": "curl_8.23.0-1_mipsel-3.4.ipk",
+  "sha256": "c574651cac742b5e291a001c7c246e3cdb98a580f210b8bd3874d8868b99be5a",
+  "size": 89297,
+  "status": "ok"
+ },
+ {
+  "package": "gcc",
+  "file": "gcc_8.4.0-9_mipsel-3.4.ipk",
+  "sha256": "575a61bfc28df6480062f6b89bad23abfec177e158b214c0eca770be337e3767",
+  "size": 41717793,
+  "status": "ok"
+ },
+ {
+  "package": "git",
+  "file": "git_2.50.1-2_mipsel-3.4.ipk",
+  "sha256": "fd2bb6ff28a06d4ebd9eb3d70915c8865efb5e4790d925888b4ecfcf7615ac44",
+  "size": 6484574,
+  "status": "ok"
+ },
+ {
+  "package": "git-http",
+  "file": "git-http_2.50.1-2_mipsel-3.4.ipk",
+  "sha256": "41521f0ecc7ace88574fa4c24ae7e8c2e144347cf28a062b6bbef7a44e6e6fc7",
+  "size": 2902112,
+  "status": "ok"
+ },
+ {
+  "package": "libacl",
+  "file": "libacl_2.4.0-1_mipsel-3.4.ipk",
+  "sha256": "95d2058bb4eb436e05243f887a566f5ee5efd477da410f017b5db29a5a6287cc",
+  "size": 18544,
+  "status": "ok"
+ },
+ {
+  "package": "libatomic",
+  "file": "libatomic_8.4.0-12_mipsel-3.4.ipk",
+  "sha256": "acaf79117b6195761f01b7188ed69bd3253580060b0bd5e4062a476290a26a5b",
+  "size": 7131,
+  "status": "ok"
+ },
+ {
+  "package": "libattr",
+  "file": "libattr_2.6.0-1_mipsel-3.4.ipk",
+  "sha256": "167c4cc5faccb9e5bb03aab9c61e839de8676d84e2e6741bc9ebb244ccabd875",
+  "size": 8746,
+  "status": "ok"
+ },
+ {
+  "package": "libbfd",
+  "file": "libbfd_2.46.0-1_mipsel-3.4.ipk",
+  "sha256": "28cb67d45c7dfee924404510af3cc0e641207176c9b9d7ca937486360a6a4ca7",
+  "size": 569213,
+  "status": "ok"
+ },
+ {
+  "package": "libbz2",
+  "file": "libbz2_1.0.8-2_mipsel-3.4.ipk",
+  "sha256": "6d49d25030f6a8b4f1d9e03905c6cdd669706e0c78b3119dadae0e6abbe57c4a",
+  "size": 34193,
+  "status": "ok"
+ },
+ {
+  "package": "libc",
+  "file": "libc_2.27-12_mipsel-3.4.ipk",
+  "sha256": "45c7ef0bda2acb4475a75efee9734e83f69f54e128971b7a196d88c8b048a222",
+  "size": 1398785,
+  "status": "ok"
+ },
+ {
+  "package": "libctf",
+  "file": "libctf_2.46.0-1_mipsel-3.4.ipk",
+  "sha256": "9dda7d81112b51726a7623aaa87a9ccdf84200916c4856841806e5e1ad74c9df",
+  "size": 171383,
+  "status": "ok"
+ },
+ {
+  "package": "libcurl",
+  "file": "libcurl_8.23.0-1_mipsel-3.4.ipk",
+  "sha256": "d9388bd8c7f74178ed8615c2669f79ce16142de7096ae7a8c587f6a453dc592d",
+  "size": 333200,
+  "status": "ok"
+ },
+ {
+  "package": "libgcc",
+  "file": "libgcc_8.4.0-12_mipsel-3.4.ipk",
+  "sha256": "bbecc26b579470d52053b72e41dddb70415963eac9f74baf1747b9d2ecdcaaa3",
+  "size": 37347,
+  "status": "ok"
+ },
+ {
+  "package": "libiconv-full",
+  "file": "libiconv-full_1.18-1_mipsel-3.4.ipk",
+  "sha256": "1b2a673eb41afb64f12f8eab89f460e5b48692b120883a2b2160148beecd568d",
+  "size": 676897,
+  "status": "ok"
+ },
+ {
+  "package": "libintl-full",
+  "file": "libintl-full_0.24.2-1_mipsel-3.4.ipk",
+  "sha256": "e16280f0e363cce1c37803b5f509ec4e68399f32cd7a730faa5e4506dcb0cf3e",
+  "size": 32341,
+  "status": "ok"
+ },
+ {
+  "package": "liblzma",
+  "file": "liblzma_5.8.4-2_mipsel-3.4.ipk",
+  "sha256": "ced0e93fc00efbf10961d56ae822f7d3c1e8039235792a8fb6500ba5cfc1ad7a",
+  "size": 105523,
+  "status": "ok"
+ },
+ {
+  "package": "libnghttp2",
+  "file": "libnghttp2_1.70.0-1_mipsel-3.4.ipk",
+  "sha256": "cd0a37d8a31b79b5382448b3b00c25e9ca45e01c61cf911f5aee3c353e9da4f0",
+  "size": 72069,
+  "status": "ok"
+ },
+ {
+  "package": "libopcodes",
+  "file": "libopcodes_2.46.0-1_mipsel-3.4.ipk",
+  "sha256": "0a7e5d52be142bfd948e91dd4077924461520ee5c25261b89b03f1e5b0436aa8",
+  "size": 68040,
+  "status": "ok"
+ },
+ {
+  "package": "libopenssl",
+  "file": "libopenssl_3.5.9-3_mipsel-3.4.ipk",
+  "sha256": "f9fa18a15c0e8683c92ec00831fdc25ae0b71fca2652597c83492ea950502061",
+  "size": 1996980,
+  "status": "ok"
+ },
+ {
+  "package": "libpthread",
+  "file": "libpthread_2.27-12_mipsel-3.4.ipk",
+  "sha256": "8f50a9f331ad7b2bf6125c8826f71b643db62a113f09a93a3827ef3520bb3d34",
+  "size": 49454,
+  "status": "ok"
+ },
+ {
+  "package": "librt",
+  "file": "librt_2.27-12_mipsel-3.4.ipk",
+  "sha256": "49880f71e56b1f14738b3ff1412d41a632a3c679e802d06fafdabd227566ce85",
+  "size": 14976,
+  "status": "ok"
+ },
+ {
+  "package": "libssp",
+  "file": "libssp_8.4.0-12_mipsel-3.4.ipk",
+  "sha256": "880895275bbdc0c9e6e59393f5d02b32ed06b5e68d29f22f36d054b74b4f4917",
+  "size": 4087,
+  "status": "ok"
+ },
+ {
+  "package": "libstdcpp",
+  "file": "libstdcpp_8.4.0-12_mipsel-3.4.ipk",
+  "sha256": "5e1c6a59222ed9bc65a9a55f7f48aaba53655b53f4f9e3f36d5845bb101dcddc",
+  "size": 374443,
+  "status": "ok"
+ },
+ {
+  "package": "libunistring",
+  "file": "libunistring_1.4.2-1_mipsel-3.4.ipk",
+  "sha256": "c5896b96b67ec0213ca9582e6a1414044126bdb21e9ef25cff0640853b542704",
+  "size": 730320,
+  "status": "ok"
+ },
+ {
+  "package": "libxml2",
+  "file": "libxml2_2.15.4-1_mipsel-3.4.ipk",
+  "sha256": "35839b987d18c2e9a8e01cb6113d456f35a7aae0181e9372aa3d66a5551679d9",
+  "size": 541460,
+  "status": "ok"
+ },
+ {
+  "package": "libzstd",
+  "file": "libzstd_1.5.7-1_mipsel-3.4.ipk",
+  "sha256": "e25d978c298ef4834abe4de9d4e66faffc331107832ad214e7a0c9d8b99ca1bf",
+  "size": 356915,
+  "status": "ok"
+ },
+ {
+  "package": "objdump",
+  "file": "objdump_2.46.0-1_mipsel-3.4.ipk",
+  "sha256": "8a2c84b1f13494bce65519cce5795990615d40913458031889d994a1cc42f2ab",
+  "size": 195360,
+  "status": "ok"
+ },
+ {
+  "package": "openssh-sftp-server",
+  "file": "openssh-sftp-server_10.6_p1-2_mipsel-3.4.ipk",
+  "sha256": "bcf299782dff65a8330f5594a2160fc41d4db135281076471f32957dcfd24243",
+  "size": 73172,
+  "status": "ok"
+ },
+ {
+  "package": "socat",
+  "file": "socat_1.8.1.1-1_mipsel-3.4.ipk",
+  "sha256": "ae40bf5efc0858953b20a96fd90ac65c8a9ce53f7b2954d671db4496ad341b82",
+  "size": 147618,
+  "status": "ok"
+ },
+ {
+  "package": "tar",
+  "file": "tar_1.35-2_mipsel-3.4.ipk",
+  "sha256": "0d0365e22f8fda65fec78f2557b387a7db796c0155a9a7dd4c306feff9a64c54",
+  "size": 233700,
+  "status": "ok"
+ },
+ {
+  "package": "xz",
+  "file": "xz_5.8.4-2_mipsel-3.4.ipk",
+  "sha256": "31f5a6872ce49fd02bfdd2dc6479e2fde1132d5eba56f8e9ece8bc76171a65f1",
+  "size": 39869,
+  "status": "ok"
+ },
+ {
+  "package": "xz-utils",
+  "file": "xz-utils_5.8.4-2_mipsel-3.4.ipk",
+  "sha256": "8c34a402e9a2433b97c19c107e8f9dcf291b755acb0ca2c7167639d338d87165",
+  "size": 900,
+  "status": "ok"
+ },
+ {
+  "package": "zlib",
+  "file": "zlib_2.3.3-2_mipsel-3.4.ipk",
+  "sha256": "e0a35204c1bea9e8ee024fce28eb318735ca0f7dbd4d4f81488cce02fcc3f6f3",
+  "size": 72252,
+  "status": "ok"
+ }
+]
